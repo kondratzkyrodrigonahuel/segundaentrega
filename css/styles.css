@@ -1,0 +1,60 @@
+/* saque de google esos 2 tipos  */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+/* decir que un 1rem = 10 px*/
+html{
+  font-size: 62.5%;
+}
+/* declaración de paletas de colores y variables */
+:root {
+  --color-primary: rgb(45, 106, 79);
+  --color-secondary: rgb(241, 247, 238);
+  --color-accent:#be320f;
+  --color-text: rgb(0, 0, 0);
+}
+/* el cuerpo de la pagina */
+body {
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  font-family: "Roboto", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+/* estilos para los encabezados */
+h1, h2, h3{
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+h1{
+  font-size: 4rem;
+}
+h2, h3{
+  font-size: 2rem;
+}
+p{
+  font-family:"Roboto", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--color-text);
+}
+.volver{
+  color:var(--color-accent);
+  text-decoration: none;
+}
+/* estilos para el pie de pagina */
+footer ul{
+  list-style: none;
+}
+/* estilos para el menu de navegacion */
+.menu {
+
+  list-style: none;
+  display: flex;
+  justify-content: right;
+  gap: 2rem;
+  
+}
+nav a{
+  color: var(--color-primary);
+  text-decoration: none;
+}
